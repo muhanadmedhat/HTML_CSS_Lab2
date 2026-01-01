@@ -1,0 +1,8 @@
+p, div, span {
+    font-family: 'Lucida Calligraphy', 'Lucida Handwriting', cursive;
+}
+
+div>h1{
+    text-align: center;
+}
+
